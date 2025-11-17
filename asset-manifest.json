@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/lumibyte-assignment-github/static/css/main.289d0500.css",
+    "main.js": "/lumibyte-assignment-github/static/js/main.ea209835.js",
+    "static/js/453.d7446e4a.chunk.js": "/lumibyte-assignment-github/static/js/453.d7446e4a.chunk.js",
+    "index.html": "/lumibyte-assignment-github/index.html",
+    "main.289d0500.css.map": "/lumibyte-assignment-github/static/css/main.289d0500.css.map",
+    "main.ea209835.js.map": "/lumibyte-assignment-github/static/js/main.ea209835.js.map",
+    "453.d7446e4a.chunk.js.map": "/lumibyte-assignment-github/static/js/453.d7446e4a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.289d0500.css",
+    "static/js/main.ea209835.js"
+  ]
+}
